@@ -163,5 +163,5 @@ function fiche(p, ref) {
   var h = p.h || '';
   return '<article class="fc" data-s="' + p.s + '"><a class="fc-im" href="' + u + '"' + x + ' aria-hidden="true" tabindex="-1"><img src="' + libImg(p) + '" alt="" loading="lazy"><span class="slip fc-slip">' + esc(sy ? 'Free trial' : slipLabel(p)) + ' →</span></a>' +
     '<div><h3><a href="' + u + '"' + x + '>' + esc(p.c === 'systems' ? p.sn : p.t) + '</a></h3>' + (by ? '<div class="fc-by">' + esc(by) + '</div>' : '') + '<p>' + esc(h) + '</p>' +
-    '<a class="fc-go" href="' + u + '"' + x + '>' + (sy ? 'Try it free' : 'See inside') + ' →</a></div></article>';
+    '<a class="fc-go" href="' + u + '"' + x + '>' + 'See inside' + ' →</a></div></article>';
 }
