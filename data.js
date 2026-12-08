@@ -4,6 +4,14 @@ var PODIA="https://shop.antidote-thechannel.com/";
 var YT_SUB="https://www.youtube.com/channel/UCQUnqaW8Q33siyLYhisN7HQ?sub_confirmation=1";
 var VIDEOS=[
  {
+  "id": "P_52QadHyLQ",
+  "t": "Essentialism",
+  "full": "How to Take Back Control of Your Life (Essentialism)",
+  "d": "2026-12-08",
+  "a": "Greg McKeown",
+  "p": "take-back-control-of-your-life"
+ },
+ {
   "id": "9sOjokN0xJQ",
   "t": "Deep Work",
   "full": "How This MIT PhD Stops Working at 5:30 PM and Still Gets Ahead (Deep Work)",
