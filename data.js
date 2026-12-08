@@ -269,6 +269,27 @@ var P=[
   "o": 4334435
  },
  {
+  "s": "take-back-control-of-your-life",
+  "c": "blueprints",
+  "k": "Blueprint",
+  "t": "Take Back Control of Your Life",
+  "bk": "Essentialism",
+  "by": "Greg McKeown",
+  "pr": 0,
+  "u": "blueprint-take-back-control-of-your-life",
+  "o": 7813321,
+  "img": "assets/blueprint-essentialism.png",
+  "h": "Ready to stop saying yes to everyone, and take back control of your own life?",
+  "d": "Ready to stop saying yes to everyone, and take back control of your own life? This blueprint breaks down the key ideas from Greg McKeown’s Essentialism into a simple, structured guide. Instead of treating the book as theory, you’ll discover how its lessons apply to your everyday life: the to-do list that never ends, the favors you can’t refuse, the opportunities you say yes to, and the days that end up belonging to someone else.",
+  "lt": "Inside, you’ll",
+  "l": [
+   "Spot the 3 lies that make you say yes to everything, and the paradox that makes successful people lose control",
+   "Take back the 6 areas of your life one at a time: your mind, your health, your relationships, your stuff, your work and your days",
+   "Know exactly what to say, with “instead of / say this” examples to say no without hurting anyone",
+   "Build your own system: the 90 Percent Rule filter, an evening journal, and a checklist to use before every yes"
+  ]
+ },
+ {
   "s": "focus-like-its-your-job",
   "c": "blueprints",
   "k": "Blueprint",
